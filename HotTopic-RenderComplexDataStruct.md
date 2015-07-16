@@ -13,7 +13,7 @@ Topic 字段不仅可存储普通文本，还可以存储 html 代码。如果�
 
 **示例**
 
-···javascript
+```javascript
 node_topic = '3月份人员出勤率<br/>';
 node_topic += '<table>';
 node_topic += '<tr><td>市场部</td><td>84%</td></tr>';
